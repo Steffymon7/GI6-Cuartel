@@ -251,7 +251,7 @@ export default function GI6Dashboard() {
             )}
           </>
         )}
-      </main>
+      </main> 
     </div>
   )
 }
